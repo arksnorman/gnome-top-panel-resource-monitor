@@ -1,0 +1,8 @@
+{
+  "name": "CPU, RAM resource monitor",
+  "description": "CPU, RAM resource monitor",
+  "uuid": "cc7841e5-bc57-4ce2-aca8-9e5771bd6137",
+  "shell-version": [
+    "48"
+  ]
+}
